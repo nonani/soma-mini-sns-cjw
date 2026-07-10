@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="820" viewBox="0 0 1200 820" role="img" aria-labelledby="title desc">
+  <title id="title">Mini SNS 핵심 유즈케이스 다이어그램</title>
+  <desc id="desc">비회원은 회원가입 및 로그인을 사용하고, 로그인 사용자는 피드 조회, 게시글 관리, 댓글과 좋아요 반응, 내 정보와 내 게시글 조회를 사용한다.</desc>
+  <defs>
+    <filter id="soft-shadow" x="-20%" y="-30%" width="140%" height="160%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0f172a" flood-opacity="0.10" />
+    </filter>
+  </defs>
+  <rect width="1200" height="820" fill="#ffffff" />
+  <rect x="210" y="30" width="780" height="760" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="2" />
+
+  <g font-family="Arial, Apple SD Gothic Neo, sans-serif" text-anchor="middle">
+    <text x="600" y="65" font-size="22" font-weight="700" fill="#0f172a">Mini SNS</text>
+    <text x="600" y="86" font-size="13" fill="#64748b">핵심 유즈케이스</text>
+  </g>
+
+  <g fill="none" stroke="#94a3b8" stroke-width="2" stroke-linecap="round">
+    <line x1="116" y1="148" x2="385" y2="165" />
+    <line x1="116" y1="148" x2="385" y2="285" />
+    <line x1="815" y1="285" x2="1084" y2="428" />
+    <line x1="815" y1="405" x2="1084" y2="428" />
+    <line x1="815" y1="525" x2="1084" y2="428" />
+    <line x1="815" y1="645" x2="1084" y2="428" />
+  </g>
+
+  <g filter="url(#soft-shadow)" stroke-width="2">
+    <ellipse cx="600" cy="165" rx="215" ry="40" fill="#fffbeb" stroke="#d97706" />
+    <ellipse cx="600" cy="285" rx="215" ry="40" fill="#eff6ff" stroke="#3b82f6" />
+    <ellipse cx="600" cy="405" rx="215" ry="40" fill="#eff6ff" stroke="#3b82f6" />
+    <ellipse cx="600" cy="525" rx="215" ry="40" fill="#eff6ff" stroke="#3b82f6" />
+    <ellipse cx="600" cy="645" rx="215" ry="40" fill="#eff6ff" stroke="#3b82f6" />
+  </g>
+
+  <g font-family="Arial, Apple SD Gothic Neo, sans-serif" text-anchor="middle">
+    <text x="600" y="157" font-size="13" font-weight="600" fill="#b45309">UC-01 · 게스트</text>
+    <text x="600" y="181" font-size="18" font-weight="700" fill="#0f172a">회원가입 및 로그인</text>
+
+    <text x="600" y="277" font-size="13" font-weight="600" fill="#2563eb">UC-02 · 게스트 미리보기 / 회원</text>
+    <text x="600" y="301" font-size="18" font-weight="700" fill="#0f172a">게시글 미리보기 · 피드/상세 조회</text>
+
+    <text x="600" y="397" font-size="13" font-weight="600" fill="#2563eb">UC-03 · 회원/작성자</text>
+    <text x="600" y="421" font-size="18" font-weight="700" fill="#0f172a">게시글 작성 · 수정 · 삭제</text>
+
+    <text x="600" y="517" font-size="13" font-weight="600" fill="#2563eb">UC-04 · 회원</text>
+    <text x="600" y="541" font-size="18" font-weight="700" fill="#0f172a">댓글 · 좋아요 반응</text>
+
+    <text x="600" y="637" font-size="13" font-weight="600" fill="#2563eb">UC-05 · 회원</text>
+    <text x="600" y="661" font-size="18" font-weight="700" fill="#0f172a">내 정보 · 내 게시글 조회</text>
+  </g>
+
+  <g stroke="#334155" stroke-width="2.5" fill="#ffffff" stroke-linecap="round">
+    <circle cx="90" cy="118" r="15" />
+    <line x1="90" y1="133" x2="90" y2="176" />
+    <line x1="64" y1="148" x2="116" y2="148" />
+    <line x1="90" y1="176" x2="68" y2="205" />
+    <line x1="90" y1="176" x2="112" y2="205" />
+
+    <circle cx="1110" cy="398" r="15" />
+    <line x1="1110" y1="413" x2="1110" y2="456" />
+    <line x1="1084" y1="428" x2="1136" y2="428" />
+    <line x1="1110" y1="456" x2="1088" y2="485" />
+    <line x1="1110" y1="456" x2="1132" y2="485" />
+  </g>
+  <g font-family="Arial, Apple SD Gothic Neo, sans-serif" font-size="16" font-weight="700" fill="#0f172a" text-anchor="middle">
+    <text x="90" y="235">비회원</text>
+    <text x="1110" y="518">로그인 사용자</text>
+  </g>
+</svg>
