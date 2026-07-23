@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="820" viewBox="0 0 1200 820" role="img" aria-labelledby="title desc">
   <title id="title">Mini SNS 핵심 유즈케이스 다이어그램</title>
-  <desc id="desc">비회원은 회원가입 및 로그인을 사용하고, 로그인 사용자는 피드 조회, 게시글 관리, 댓글과 좋아요 반응, 내 정보와 내 게시글 조회를 사용한다.</desc>
+  <desc id="desc">비회원은 게시글 조회와 좋아요를 사용할 수 있고, 회원가입 시 좋아요가 회원 계정으로 이전된다. 회원은 게시글과 댓글을 관리하고 내 정보를 조회한다.</desc>
   <defs>
     <filter id="soft-shadow" x="-20%" y="-30%" width="140%" height="160%">
       <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0f172a" flood-opacity="0.10" />
@@ -17,6 +17,7 @@
   <g fill="none" stroke="#94a3b8" stroke-width="2" stroke-linecap="round">
     <line x1="116" y1="148" x2="385" y2="165" />
     <line x1="116" y1="148" x2="385" y2="285" />
+    <line x1="116" y1="148" x2="385" y2="525" />
     <line x1="815" y1="285" x2="1084" y2="428" />
     <line x1="815" y1="405" x2="1084" y2="428" />
     <line x1="815" y1="525" x2="1084" y2="428" />
@@ -33,16 +34,16 @@
 
   <g font-family="Arial, Apple SD Gothic Neo, sans-serif" text-anchor="middle">
     <text x="600" y="157" font-size="13" font-weight="600" fill="#b45309">UC-01 · 게스트</text>
-    <text x="600" y="181" font-size="18" font-weight="700" fill="#0f172a">회원가입 및 로그인</text>
+    <text x="600" y="181" font-size="18" font-weight="700" fill="#0f172a">회원가입 · 로그인 · 좋아요 이전</text>
 
-    <text x="600" y="277" font-size="13" font-weight="600" fill="#2563eb">UC-02 · 게스트 미리보기 / 회원</text>
-    <text x="600" y="301" font-size="18" font-weight="700" fill="#0f172a">게시글 미리보기 · 피드/상세 조회</text>
+    <text x="600" y="277" font-size="13" font-weight="600" fill="#2563eb">UC-02 · 게스트 / 회원</text>
+    <text x="600" y="301" font-size="18" font-weight="700" fill="#0f172a">게시글 목록 · 상세 조회</text>
 
     <text x="600" y="397" font-size="13" font-weight="600" fill="#2563eb">UC-03 · 회원/작성자</text>
-    <text x="600" y="421" font-size="18" font-weight="700" fill="#0f172a">게시글 작성 · 수정 · 삭제</text>
+    <text x="600" y="421" font-size="18" font-weight="700" fill="#0f172a">게시글 관리 · 댓글 작성/삭제</text>
 
-    <text x="600" y="517" font-size="13" font-weight="600" fill="#2563eb">UC-04 · 회원</text>
-    <text x="600" y="541" font-size="18" font-weight="700" fill="#0f172a">댓글 · 좋아요 반응</text>
+    <text x="600" y="517" font-size="13" font-weight="600" fill="#2563eb">UC-04 · 게스트 / 회원</text>
+    <text x="600" y="541" font-size="18" font-weight="700" fill="#0f172a">좋아요 추가 · 취소</text>
 
     <text x="600" y="637" font-size="13" font-weight="600" fill="#2563eb">UC-05 · 회원</text>
     <text x="600" y="661" font-size="18" font-weight="700" fill="#0f172a">내 정보 · 내 게시글 조회</text>
