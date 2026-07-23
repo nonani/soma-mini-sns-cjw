@@ -1,6 +1,6 @@
 from datetime import datetime, timedelta, timezone
 
-from sqlalchemy import DateTime, String
+from sqlalchemy import String, TIMESTAMP
 from sqlalchemy.orm import Mapped, mapped_column
 
 from app.database import Base
@@ -20,12 +20,12 @@ class GuestSession(Base):
         nullable=False,
     )
     created_at: Mapped[datetime] = mapped_column(
-        DateTime(timezone=True),
+        TIMESTAMP(timezone=True),
         default=lambda: datetime.now(timezone.utc),
         nullable=False,
     )
     expires_at: Mapped[datetime] = mapped_column(
-        DateTime(timezone=True),
+        TIMESTAMP(timezone=True),
         default=lambda: datetime.now(timezone.utc)
         + timedelta(hours=24 * 5),
         nullable=False,

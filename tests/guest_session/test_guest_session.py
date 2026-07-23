@@ -6,7 +6,7 @@ from sqlalchemy.engine import Engine
 from sqlalchemy.orm import Session
 from sqlalchemy.pool import StaticPool
 
-from app.features.guest_session.model import GuestSession
+from app.guest_session.model import GuestSession
 from app.main import create_app
 
 

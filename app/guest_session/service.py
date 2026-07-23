@@ -2,8 +2,8 @@ from datetime import datetime, timezone
 from hashlib import sha256
 from secrets import token_urlsafe
 
-from app.features.guest_session.model import GuestSession
-from app.features.guest_session.repository import GuestSessionRepository
+from app.guest_session.model import GuestSession
+from app.guest_session.repository import GuestSessionRepository
 
 
 class InvalidGuestTokenError(Exception):

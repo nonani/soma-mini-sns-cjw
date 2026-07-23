@@ -5,7 +5,7 @@ from sqlalchemy.engine import Engine
 from sqlalchemy.exc import SQLAlchemyError
 from sqlalchemy.orm import Session
 
-from app.features.guest_session.model import GuestSession
+from app.guest_session.model import GuestSession
 
 
 class GuestSessionRepository:
